@@ -41,10 +41,10 @@ Unix desktop customization & stunning setups
 
 ```bash
 # Clone this repository
-git clone https://github.com/yourusername/wallpapers.git
+git clone https://github.com/GeekRover/WallDrop.git
 
 # Navigate to the folder
-cd wallpapers
+cd WallDrop
 ```
 
 ## 📜 License
